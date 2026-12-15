@@ -21,3 +21,5 @@ print(b)
 <img width="1917" height="1021" alt="M2-1" src="https://github.com/user-attachments/assets/09535106-2817-4235-87d5-8682a31ffa08" />
 
 ## Result
+successfully solved
+
