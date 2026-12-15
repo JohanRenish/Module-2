@@ -22,6 +22,8 @@ result(a, b)
 ```
 
 ## Output
-![Uploading M2-2.png…]()
+<img width="1917" height="1025" alt="M2-2" src="https://github.com/user-attachments/assets/ccd1c9f9-6cdf-41c2-bc62-648758d00ac3" />
 
 ## Result
+successfully solved
+
