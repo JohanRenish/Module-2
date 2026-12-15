@@ -21,3 +21,5 @@ print(f(a, b))
 <img width="1917" height="1018" alt="M2-3" src="https://github.com/user-attachments/assets/bbd62ac9-ea9b-4831-abb0-538b3475fcec" />
 
 ## Result
+successfully solved
+
